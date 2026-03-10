@@ -1,0 +1,41 @@
+// Font style
+@mixin font($size: false, $weight: false, $color: false) {
+    @if $size {
+        font-size: $size;
+    }
+    @if $weight {
+        font-weight: $weight;
+    }
+    @if $color {
+        color: $color;
+    }
+}
+
+// Transition
+@mixin transition($transition) {
+    transition: $transition;
+    -webkit-transition: $transition;
+    -moz-transition: $transition;
+    -ms-transition: $transition;
+}
+
+// Transform
+@mixin transform($transform) {
+    transform: $transform;
+    -webkit-transform: $transform;
+    -moz-transform: $transform;
+    -ms-transform: $transform;
+}
+
+// Rotate
+@mixin rotate($deg) {
+    @include transform(rotate(#{$deg}deg));
+}
+
+// Border-radius
+@mixin radius($border-radius) {
+    border-radius: $border-radius;
+    -webkit-border-radius: $border-radius;
+    -moz-border-radius: $border-radius;
+    -ms-border-radius: $border-radius;
+}

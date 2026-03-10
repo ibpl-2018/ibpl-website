@@ -1,0 +1,313 @@
+.portfolio-section {
+    .portfolio {
+        .filters {
+            text-align: center;
+            margin-top: 20px;
+
+            ul {
+                display: flex;
+                @media (max-width: 450.99px) {
+                    flex-flow: wrap;
+                    align-items: flex-start;
+                }
+
+                li {
+                    display: inline-flex;
+                    cursor: pointer;
+                    border-bottom: 1px solid #69696954;
+                    width: 25%;
+                    padding-bottom: 1.5rem;
+                    transition: all 0.4s ease-in-out;
+
+                    @media (max-width: 450.99px) {
+                        width: 50%;
+                        padding-top: 1.5rem;
+                        &:first-child,
+                        &:nth-child(2) {
+                            padding-top: 0;
+                        }
+                    }
+
+                    svg {
+                        transition: all 0.4s ease-in-out;
+                        margin-right: 10px;
+                        path {
+                            transition: all 0.4s ease-in-out;
+                            fill: $black-color;
+                        }
+                    }
+
+                    p {
+                        transition: all 0.4s ease-in-out;
+                        margin: 0;
+                        font-weight: 600;
+                    }
+
+                    span {
+                        color: $text-color;
+                        font-size: 14px;
+                    }
+
+                    &.active {
+                        margin-bottom: -1px;
+                        border-bottom: 3px solid $sky-blue-color;
+                        color: $sky-blue-color;
+                        svg {
+                            fill: $sky-blue-color;
+                            path {
+                                fill: $sky-blue-color;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+
+        .filters-content {
+            margin-top: 30px;
+            .all {
+                margin-bottom: 2.5rem;
+                min-height: 400px;
+                @media (max-width: 450.99px) {
+                    margin-bottom: 1.5rem;
+                }
+            }
+
+            .show {
+                opacity: 1;
+                visibility: visible;
+                transition: all 0.4s ease-in-out;
+            }
+
+            .hide {
+                opacity: 0;
+                visibility: hidden;
+                transition: all 0.4s ease-in-out;
+            }
+        }
+    }
+
+    .featured-projects-section {
+        background: none;
+    }
+}
+
+// ** Project Details Page CSS
+.project-details-section {
+    .pd-banner-section {
+        .pd-breadcrumb {
+            ul {
+                display: flex;
+                li {
+                    position: relative;
+                    margin-right: 10px;
+                    padding-right: 10px;
+
+                    @media (max-width: 450.99px) {
+                        margin-right: 4px;
+                        padding-right: 6px;
+                    }
+
+                    &::before {
+                        content: "|";
+                        font-size: 12px;
+                        position: absolute;
+                        right: 0px;
+                        top: 0;
+                        bottom: 0;
+                        color: $text-color;
+                        display: flex;
+                        align-items: flex-end;
+                        @media (max-width: 450.99px) {
+                            font-size: 10px;
+                            bottom: unset;
+                            top: 2px;
+                        }
+                    }
+
+                    &:last-child {
+                        &::before {
+                            display: none;
+                        }
+                    }
+
+                    a {
+                        font-size: 12px;
+                        color: $text-color;
+                        transition: all 0.4s ease-in-out;
+
+                        &:hover {
+                            color: $blue-color;
+                        }
+                    }
+                }
+            }
+        }
+
+        .pd-banner-content {
+            @media (max-width: 450.99px) {
+                img {
+                    width: 35px;
+                }
+            }
+            p {
+                display: -webkit-box;
+                max-width: 100%;
+                -webkit-line-clamp: 3;
+                -webkit-box-orient: vertical;
+                overflow: hidden;
+            }
+        }
+
+        .pd-banner-details {
+            ul {
+                display: flex;
+                li {
+                    margin-right: 4rem;
+                    &:last-child {
+                        margin: 0;
+                    }
+                    h6 {
+                        font-size: 1.125rem;
+                    }
+                }
+            }
+        }
+    }
+
+    // ** Project Details Client Overview Section
+    .pd-client-overview {
+        background-image: url("../images/bg-project-details.png");
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+
+    // ** Project Details Briefs Section
+    .pd-brief {
+        .pd-brief-circle {
+            border-radius: 100%;
+            background-color: $blue-color;
+            height: 60px;
+            width: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: $white-color;
+            font-weight: 700;
+            font-size: 1.75rem;
+            font-family: $primary-font;
+        }
+    }
+
+    // ** Project Details Solutions Section
+    .pd-solutions-section {
+        .pd-solutions-block {
+            background-color: #f2f3ed;
+            border-radius: 24px;
+            padding: 2rem;
+            @media (max-width: 450.99px) {
+                padding: 2rem 1rem;
+            }
+
+            .pd-solutions-card {
+                background-color: $white-color;
+                border-radius: 12px;
+                padding: 2rem;
+                @media (max-width: 450.99px) {
+                    padding: 2rem 1rem;
+                }
+
+                ul {
+                    li {
+                        line-height: 20px;
+                        font-size: 14px;
+                        padding-left: 0;
+                        &::before {
+                            display: none;
+                        }
+                        &:last-child {
+                            margin-bottom: 0;
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    // ** Project Details Outcome Section
+    .pd-outcome-section {
+        background-image: url("../images/portfolio/pd-img-1-7.png");
+        background-size: cover;
+        background-repeat: no-repeat;
+
+        ul {
+            // padding-left: 18px;
+            padding-left: 0px;
+            li {
+                // list-style: disc;
+                list-style: none;
+                font-size: 1rem;
+                line-height: 25px;
+                @media (max-width: 450.99px) {
+                    line-height: 18px;
+                }
+            }
+        }
+    }
+
+    // ** Project Details Recent Project Section
+    .pd-recent-project-section {
+        .featured-projects-section {
+            background: none;
+
+            .recent-project-slider {
+                &.owl-theme {
+                    transition: all ease-in-out 0.5s;
+
+                    .owl-nav {
+                        margin: 25px auto 0px auto;
+                        display: block;
+                        text-align: center;
+
+                        .owl-prev,
+                        .owl-next {
+                            outline: none !important;
+                            transition: all 0.4s ease-in-out;
+
+                            &::after {
+                                content: "";
+                                height: 32px;
+                                width: 32px;
+                                display: block;
+                                background-size: auto;
+                                border: none;
+                                margin: auto;
+                                background-repeat: no-repeat;
+                                background-position: center center;
+                                transition: all 0.4s ease-in-out;
+                            }
+
+                            span {
+                                display: none;
+                            }
+                        }
+
+                        .owl-prev {
+                            margin-right: 5px;
+                            &:after {
+                                background-image: url("../images/portfolio/icon-left-arrow.svg");
+                            }
+                        }
+
+                        .owl-next {
+                            margin-left: 5px;
+                            &:after {
+                                background-image: url("../images/portfolio/icon-right-arrow.svg");
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

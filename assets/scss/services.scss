@@ -1,0 +1,180 @@
+.service-page {
+    .about-us-banner {
+        .section-heading {
+            position: relative;
+            margin-top: 10rem;
+            padding-bottom: 23rem;
+
+            @media (max-width: 1550.99px) {
+                margin-top: 6rem;
+                padding-bottom: 16rem;
+            }
+            @media (max-width: 1440.99px) {
+                padding-bottom: 13rem;
+            }
+            @media (max-width: 1366.99px) {
+                margin-top: 3rem;
+                padding-bottom: 14rem;
+            }
+            @media (max-width: 1280.99px) {
+                padding-bottom: 12rem;
+            }
+            @media (max-width: 1024.99px) {
+                margin-top: 0rem;
+                padding-bottom: 7rem;
+            }
+            @media (max-width: 820.99px) {
+                margin-top: 2rem;
+                padding-bottom: 6rem;
+                h1 {
+                    line-height: 50px;
+                }
+            }
+            @media (max-width: 450.99px) {
+                margin-top: 2rem;
+                padding-bottom: 5rem;
+            }
+        }
+
+        &::before {
+            content: " ";
+            position: absolute;
+            right: 0;
+            top: -40px;
+            background-image: url("../images/icon-about-heading-back.svg");
+            background-repeat: no-repeat;
+            background-size: contain;
+            width: 130px;
+            height: 75px;
+            @media (max-width: 1550.99px) {
+                top: -20px;
+            }
+            @media (max-width: 450.99px) {
+                top: -30px;
+            }
+        }
+    }
+
+    .service-our-solution-section {
+        .service-solution-card {
+            background-image: url("../images/bg-services-solution.png");
+            background-repeat: no-repeat;
+            background-size: cover;
+
+            ul {
+                li {
+                    @media (max-width: 820.99px) {
+                        margin-bottom: 5px;
+                    }
+                }
+            }
+        }
+    }
+}
+
+// ** HOME - 4 - What We Do? Section SCSS
+.service-why-choose-section {
+    background-image: url("../images/bg-service-why-choose.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+
+    .why-choose-block {
+        .why-choose-card {
+            background-color: $white-color;
+            border-radius: 24px;
+            padding: 40px 40px;
+            box-shadow: 0px 4px 4px rgba(0, 0, 0, 25%);
+            @media (max-width: 420.99px) {
+                padding: 2rem;
+            }
+
+            h6 {
+                color: #000c29;
+            }
+
+            p {
+                color: #696969;
+                display: -webkit-box;
+                max-width: 100%;
+                -webkit-line-clamp: 6;
+                -webkit-box-orient: vertical;
+                overflow: hidden;
+                margin: 0;
+
+                @media (max-width: 1024.99px) {
+                    -webkit-line-clamp: 6;
+                    min-height: 100px;
+                }
+
+                @media (max-width: 820.99px) {
+                    // -webkit-line-clamp: 4;
+                    min-height: unset;
+                }
+            }
+        }
+    }
+}
+
+// ~ Service Details Page SCSS
+
+.service-d-page {
+    .service-d-banner {
+        background-image: url("../images/bg-services-details.png");
+        background-size: 100%;
+        background-repeat: no-repeat;
+        background-position-y: top;
+
+        @media (max-width: 820.99px) {
+            background-position-x: center;
+            background-size: cover;
+        }
+
+        @media (max-width: 450.99px) {
+            background-size: auto;
+        }
+        .section-heading {
+            position: relative;
+            margin-top: 10rem;
+            padding-bottom: 23rem;
+
+            @media (max-width: 1550.99px) {
+                margin-top: 6rem;
+                padding-bottom: 16rem;
+            }
+            @media (max-width: 1440.99px) {
+                padding-bottom: 13rem;
+            }
+            @media (max-width: 1366.99px) {
+                margin-top: 3rem;
+                padding-bottom: 14rem;
+            }
+            @media (max-width: 1280.99px) {
+                padding-bottom: 12rem;
+            }
+            @media (max-width: 1024.99px) {
+                margin-top: 0rem;
+                padding-bottom: 7rem;
+            }
+            @media (max-width: 820.99px) {
+                margin-top: 2rem;
+                padding-bottom: 6rem;
+                h1 {
+                    line-height: 50px;
+                }
+            }
+            @media (max-width: 450.99px) {
+                margin-top: 2rem;
+                padding-bottom: 5rem;
+            }
+        }
+    }
+
+    .sd-about-service {
+        position: relative;
+        &::before {
+            content: " ";
+            position: absolute;
+            right: 0;
+        }
+    }
+}

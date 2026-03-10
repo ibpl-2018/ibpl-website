@@ -1,0 +1,77 @@
+.how-we-work-page {
+    .how-we-work-banner {
+        background-image: url("../images/bg-how-we-work.png");
+        background-size: 100%;
+        background-repeat: no-repeat;
+        background-position-y: top;
+        background-color: $white-color;
+
+        @media (max-width: 820.99px) {
+            background-position-x: center;
+            background-size: cover;
+        }
+
+        @media (max-width: 450.99px) {
+            background-size: cover;
+        }
+
+        .section-heading {
+            position: relative;
+            padding-bottom: 12rem;
+            @media (max-width: 1024.99px) {
+                padding-bottom: 8rem;
+            }
+            @media (max-width: 820.99px) {
+                padding-bottom: 4rem;
+            }
+            @media (max-width: 450.99px) {
+                padding-bottom: 2rem;
+            }
+
+            h1 {
+                line-height: 60px;
+                @media (max-width: 450.99px) {
+                    line-height: 40px;
+                }
+            }
+        }
+    }
+}
+
+.how-we-work-keybenifits {
+    .how-we-work-keybenifits-card {
+        background-image: url("../images/bg-how-we-work-keybenifits.png");
+        background-repeat: no-repeat;
+        background-size: cover;
+        border-radius: 26px;
+
+        ul {
+            li {
+                @media (max-width: 820.99px) {
+                    margin-bottom: 5px;
+                }
+            }
+        }
+
+        .keybenifits-block {
+            display: flex;
+            align-items: flex-start;
+            p {
+                font-weight: 500;
+                margin-bottom: 0.3rem;
+            }
+            span {
+                font-size: 16px;
+            }
+        }
+    }
+}
+
+.what-sets-section {
+    ul {
+        li {
+            min-width: 49%;
+            display: inline-block;
+        }
+    }
+}

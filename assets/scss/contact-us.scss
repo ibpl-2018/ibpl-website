@@ -1,0 +1,111 @@
+.contact-section {
+    background-image: url("../images/bg-contact-us.png");
+    background-size: 100%;
+    background-repeat: no-repeat;
+    background-position-y: top;
+
+    @media (max-width: 820.99px) {
+        background-position-x: center;
+        background-size: cover;
+    }
+
+    @media (max-width: 450.99px) {
+        background-size: auto;
+    }
+
+    .contact-details {
+        ul {
+            display: flex;
+            align-items: center;
+            margin-bottom: 2rem;
+            li {
+                display: inline-block;
+
+                &:first-child {
+                    margin-right: 25px;
+                }
+                span {
+                    font-weight: 200;
+                    display: block;
+                    font-size: 15px;
+                    margin-top: 5px;
+                }
+            }
+        }
+    }
+
+    .contact-form {
+        background: #ffffff;
+        box-shadow: 20px 40px 60px rgba(0, 0, 0, 15%);
+        border-radius: 12px;
+        padding: 2rem;
+        form {
+            .group {
+                position: relative;
+                margin-bottom: 15px;
+
+                label {
+                    position: absolute;
+                    pointer-events: none;
+                    left: 15px;
+                    top: 15px;
+                    font-size: 14px;
+                    color: rgb(105 105 105 / 70%);
+                    transition: all 0.4s ease-in-out;
+                }
+
+                .form-control {
+                    &:focus ~ label,
+                    &:valid ~ label {
+                        top: -6px;
+                        font-size: 12px;
+                        padding: 0 4px;
+                        background-color: #fff;
+                    }
+                }
+
+                .iti.iti--allow-dropdown {
+                    width: 100%;
+                }
+
+                input {
+                    &#phone {
+                        &::placeholder {
+                            color: rgb(105 105 105 / 70%);
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+// ** Contact Us Map Section SCSS
+.contact-map {
+    padding-bottom: 6rem;
+}
+
+.mapouter {
+    display: table;
+}
+
+.gmap_canvas {
+    overflow: hidden;
+    position: relative;
+    height: 70vh;
+    width: 100%;
+    background: #fff;
+    iframe {
+        position: relative !important;
+        z-index: 2 !important;
+        height: 100%;
+        width: 100%;
+    }
+    a {
+        color: #fff !important;
+        position: absolute !important;
+        top: 0 !important;
+        left: 0 !important;
+        z-index: 0 !important;
+    }
+}
